@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import SearchIcon from '@mui/icons-material/Search';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import FilterAltIcon from '@mui/icons-material/FilterAlt';
 import { useSelector } from 'react-redux';
@@ -45,9 +44,6 @@ const Header = ({
                   defaultValue={searchTerm}
                   className="search-input"
                 />
-                <button type="submit" className="search-button">
-                  <SearchIcon />
-                </button>
               </div>
               <button
                 type="button"
